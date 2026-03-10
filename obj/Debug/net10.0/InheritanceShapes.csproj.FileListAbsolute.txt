@@ -1,0 +1,14 @@
+/Users/jakeo/Documents/InheritanceShapes/obj/Debug/net10.0/InheritanceShapes.GeneratedMSBuildEditorConfig.editorconfig
+/Users/jakeo/Documents/InheritanceShapes/obj/Debug/net10.0/InheritanceShapes.AssemblyInfoInputs.cache
+/Users/jakeo/Documents/InheritanceShapes/obj/Debug/net10.0/InheritanceShapes.AssemblyInfo.cs
+/Users/jakeo/Documents/InheritanceShapes/obj/Debug/net10.0/InheritanceShapes.csproj.CoreCompileInputs.cache
+/Users/jakeo/Documents/InheritanceShapes/bin/Debug/net10.0/InheritanceShapes
+/Users/jakeo/Documents/InheritanceShapes/bin/Debug/net10.0/InheritanceShapes.deps.json
+/Users/jakeo/Documents/InheritanceShapes/bin/Debug/net10.0/InheritanceShapes.runtimeconfig.json
+/Users/jakeo/Documents/InheritanceShapes/bin/Debug/net10.0/InheritanceShapes.dll
+/Users/jakeo/Documents/InheritanceShapes/bin/Debug/net10.0/InheritanceShapes.pdb
+/Users/jakeo/Documents/InheritanceShapes/obj/Debug/net10.0/InheritanceShapes.dll
+/Users/jakeo/Documents/InheritanceShapes/obj/Debug/net10.0/refint/InheritanceShapes.dll
+/Users/jakeo/Documents/InheritanceShapes/obj/Debug/net10.0/InheritanceShapes.pdb
+/Users/jakeo/Documents/InheritanceShapes/obj/Debug/net10.0/InheritanceShapes.genruntimeconfig.cache
+/Users/jakeo/Documents/InheritanceShapes/obj/Debug/net10.0/ref/InheritanceShapes.dll
